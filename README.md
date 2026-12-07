@@ -45,11 +45,11 @@ Sistem informasi absensi sekolah berbasis web (PHP native + MySQL) untuk mengelo
 3. Siapkan database MySQL/MariaDB dan import skema/data yang ada
    (dump database tidak disertakan di repository ini).
 
-4. Pastikan folder `sw-content/` dan `uploads/` dapat ditulis oleh web server.
+4. Pastikan folder `sw-content/` dapat ditulis oleh web server.
 
    ```bash
-   chown -R www-data:www-data sw-content uploads
-   find sw-content uploads -type d -exec chmod 755 {} \;
+   chown -R www-data:www-data sw-content
+   find sw-content -type d -exec chmod 755 {} \;
    ```
 
 5. Arahkan DocumentRoot Apache ke folder project dan aktifkan `mod_rewrite`.
@@ -79,8 +79,7 @@ Sistem informasi absensi sekolah berbasis web (PHP native + MySQL) untuk mengelo
 ├── sw-admin/                  # Panel admin
 ├── sw-library/                # Konfigurasi & library inti
 ├── sw-content/                # File upload/data user (sebagian di-ignore)
-├── template/                  # Tema & aset frontend
-└── uploads/                   # Upload sementara
+└── template/                  # Tema & aset frontend
 ```
 
 ## Catatan Keamanan

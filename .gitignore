@@ -17,7 +17,8 @@
 /sw-content/[0-9a-fA-F][0-9a-fA-F]*.*
 
 # ============================================================
-# Upload sementara
+# Upload sementara (folder uploads sudah dihapus dari project;
+# aturan ini dipertahankan agar upload baru tidak ikut ter-track)
 # ============================================================
 /uploads/
 
