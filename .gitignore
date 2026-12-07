@@ -1,0 +1,59 @@
+# ============================================================
+# Konfigurasi & kredensial (JANGAN di-commit)
+# ============================================================
+/sw-library/sw-config.php
+# Salin dari sw-config.example.php lalu sesuaikan.
+
+# ============================================================
+# Data user / file generated (besar & berubah terus)
+# ============================================================
+/sw-content/absen/
+/sw-content/avatar/
+/sw-content/qrcode/
+/sw-content/izin/
+
+# Gambar upload di root sw-content (nama file berawalan hash heksadesimal),
+# mis. 6a411c78235347.50928601.jpg. thumbnail.jpg tetap di-track.
+/sw-content/[0-9a-fA-F][0-9a-fA-F]*.*
+
+# ============================================================
+# Upload sementara
+# ============================================================
+/uploads/
+
+# ============================================================
+# File sisa uji / hasil ekspor
+# ============================================================
+/hasil.csv
+/pesan_siswa.csv
+/api/log.txt
+
+# ============================================================
+# Log, file sementara, dan file OS/editor
+# ============================================================
+*.log
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Opsional: dependency pihak ketiga (uncomment bila tidak ingin
+# menyimpan library di repo; project ini belum punya composer.json
+# / package.json, jadi default-nya tetap di-track)
+# ============================================================
+# /template/vendor/
+# /sw-admin/sw-assets/vendor/
+# /sw-library/PHPMailer/
+# /sw-library/PhpSpreadsheet/
+# /sw-library/fpdf/
+# /sw-library/google-client/
+# /sw-library/phpqrcode/
