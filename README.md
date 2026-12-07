@@ -82,13 +82,6 @@ Sistem informasi absensi sekolah berbasis web (PHP native + MySQL) untuk mengelo
 └── template/                  # Tema & aset frontend
 ```
 
-## Catatan Keamanan
-
-- Jangan commit `sw-library/sw-config.php` karena berisi kredensial database.
-- Ganti password default akun baru (`123456`) setelah login pertama.
-- Gunakan HTTPS pada environment produksi.
-- Folder `sw-content/` berisi data pribadi (foto absensi, avatar, QR) dan sudah di-ignore oleh Git.
-
 ## Lisensi
 
 Hak cipta © Cendana Solusindo. Hubungi pemilik repository untuk informasi lisensi.
